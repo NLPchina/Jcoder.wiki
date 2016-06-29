@@ -86,6 +86,4 @@ In this project you can fast publish your API and schedule task, dynamic edit yo
 
   ![https://raw.githubusercontent.com/wiki/NLPchina/Jcoder/3.png](https://raw.githubusercontent.com/wiki/NLPchina/Jcoder/3.png)
 
-## Wath a cool project 
-
 
