@@ -16,7 +16,7 @@ In this project you can fast publish your API and schedule task, dynamic edit yo
 
   Click `Test`->`Create-Task`
 
-  ![1.png](1.png)
+  ![https://raw.githubusercontent.com/wiki/NLPchina/Jcoder/1.png](https://raw.githubusercontent.com/wiki/NLPchina/Jcoder/1.png)
 
   Code :
 
@@ -50,7 +50,7 @@ In this project you can fast publish your API and schedule task, dynamic edit yo
 
   Click `Test`->`Create-Task`
 
-  ![2.png](2.png)
+  ![https://raw.githubusercontent.com/wiki/NLPchina/Jcoder/2.png](https://raw.githubusercontent.com/wiki/NLPchina/Jcoder/2.png)
 
   Code:
 
@@ -84,7 +84,7 @@ In this project you can fast publish your API and schedule task, dynamic edit yo
   >
   >  now your job every 5`s run once!
 
-  ![3.png](3.png)
+  ![https://raw.githubusercontent.com/wiki/NLPchina/Jcoder/3.png](https://raw.githubusercontent.com/wiki/NLPchina/Jcoder/3.png)
 
 ## Wath a cool project 
 
